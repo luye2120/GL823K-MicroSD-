@@ -1,0 +1,149 @@
+{
+  "generated_local": "2026-12-26T22:42:00+08:00",
+  "deliverables": {
+    "GL823K_Redraw_110s_配音配乐版.mp4": {
+      "bytes": 70983024,
+      "sha256": "283d662201e140ad947d72ede3c353bf7065811c114363a783ba8c68554a8e98",
+      "ffprobe": {
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "profile": "High",
+            "codec_type": "video",
+            "codec_tag_string": "avc1",
+            "width": 1080,
+            "height": 1920,
+            "pix_fmt": "yuv420p",
+            "r_frame_rate": "24/1",
+            "avg_frame_rate": "24/1",
+            "bit_rate": "4960860",
+            "nb_read_frames": "2640"
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "profile": "LC",
+            "codec_type": "audio",
+            "codec_tag_string": "mp4a",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "bit_rate": "197336",
+            "nb_read_frames": "5157"
+          }
+        ],
+        "format": {
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+          "duration": "110.000000",
+          "size": "70983024",
+          "bit_rate": "5162401",
+          "tags": {
+            "title": "我把嘉立创EDA交给AI｜110秒从零重画GL823K MicroSD读卡器",
+            "artist": "AI hardware redraw demo (DeepSeek Harness)",
+            "date": "2026-12-26",
+            "comment": "嘉立创EDA AI生态热身赛参赛演示视频。真实窗口快照与API日志回放；软件DRC通过，未打样未上电未实测。Music: Rocket Power by Kevin MacLeod (incompetech.com), licensed CC BY 4.0."
+          }
+        }
+      },
+      "full_decode_exit": 0,
+      "decode_error_bytes": 0,
+      "stream_sha256": {
+        "v:0": "cdf70a66c87e017bdf4b33953343eb99691de59590a7160c78b75fe11ca8738e",
+        "a:0": "4824e744a09d4e4fa940516c4c17ab4d584e37e97869c46df705ff32c7c80c46"
+      },
+      "ebur128_summary": {
+        "integrated_LUFS": -15.0,
+        "LRA_LU": 5.5,
+        "true_peak_dBFS": -1.0
+      },
+      "blackdetect_segments": [],
+      "silencedetect_le_-45dB_ge_0.35s": []
+    },
+    "GL823K_Redraw_110s_无旁白配乐版.mp4": {
+      "bytes": 70973356,
+      "sha256": "03032ee1f6ec99f34ab571302d3d903f70ad1428f779b2d64d55aaaeaf19e06e",
+      "ffprobe": {
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "profile": "High",
+            "codec_type": "video",
+            "codec_tag_string": "avc1",
+            "width": 1080,
+            "height": 1920,
+            "pix_fmt": "yuv420p",
+            "r_frame_rate": "24/1",
+            "avg_frame_rate": "24/1",
+            "bit_rate": "4960860",
+            "nb_read_frames": "2640"
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "profile": "LC",
+            "codec_type": "audio",
+            "codec_tag_string": "mp4a",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "bit_rate": "196634",
+            "nb_read_frames": "5157"
+          }
+        ],
+        "format": {
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+          "duration": "110.000000",
+          "size": "70973356",
+          "bit_rate": "5161698",
+          "tags": {
+            "title": "我把嘉立创EDA交给AI｜无旁白配乐版",
+            "artist": "AI hardware redraw demo (DeepSeek Harness)",
+            "date": "2026-12-26",
+            "comment": "嘉立创EDA AI生态热身赛无旁白音乐版；参赛演示视频，真实操作快照回放，软件验证不等同硬件实测。Music: Rocket Power by Kevin MacLeod (incompetech.com), licensed CC BY 4.0."
+          }
+        }
+      },
+      "full_decode_exit": 0,
+      "decode_error_bytes": 0,
+      "stream_sha256": {
+        "v:0": "cdf70a66c87e017bdf4b33953343eb99691de59590a7160c78b75fe11ca8738e",
+        "a:0": "201404d8ea69536cb672cca11074511ff7d905d480be1a69955fb4e7371a3c8e"
+      },
+      "ebur128_summary": {
+        "integrated_LUFS": -14.9,
+        "LRA_LU": 4.0,
+        "true_peak_dBFS": -1.0
+      },
+      "blackdetect_segments": [],
+      "silencedetect_le_-45dB_ge_0.35s": []
+    },
+    "GL823K_Redraw_110s_字幕.srt": {
+      "bytes": 2227,
+      "sha256": "b3e572eeaa7f2c9a6793a5bd41b342b07aba32ddd188d43d2d9012c6fec83fdc"
+    },
+    "GL823K_Redraw_110s_封面.png": {
+      "bytes": 814655,
+      "sha256": "69033fb3758ca09f06c60a9e2d276729a447d0051c006e3623d3756cff6ef420",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    }
+  },
+  "srt": {
+    "cues": 25,
+    "numbered": true,
+    "ordered_nonoverlap": true,
+    "all_in_range": true,
+    "first_start_ms": 385,
+    "last_end_ms": 106000,
+    "max_display_chars": 31
+  }
+}

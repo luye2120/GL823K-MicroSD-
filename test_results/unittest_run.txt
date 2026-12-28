@@ -1,0 +1,35 @@
+﻿python.exe : test_01_artifact_sha256_manifest (test_01_project_and_artifacts.ProjectAndArtifactsTest.test_01_artifact_s
+ha256_manifest) ... ok
+所在位置 行:26 字符: 63
++ ... NG='utf-8'; & D:\python\python.exe -m unittest discover -s tests -p ' ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_01_artifac...anifest) ... ok:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+test_02_new_project_manifest_and_naming (test_01_project_and_artifacts.ProjectAndArtifactsTest.test_02_new_project_mani
+fest_and_naming) ... ok
+test_03_compiled_schematic_and_pcb_sources_exist (test_01_project_and_artifacts.ProjectAndArtifactsTest.test_03_compile
+d_schematic_and_pcb_sources_exist) ... ok
+test_01_netlist_has_twelve_designators_and_fifty_pin_positions (test_02_netlist_and_bom.NetlistAndBomTest.test_01_netli
+st_has_twelve_designators_and_fifty_pin_positions) ... ok
+test_02_every_pin_net_matches_golden_as_built_map (test_02_netlist_and_bom.NetlistAndBomTest.test_02_every_pin_net_matc
+hes_golden_as_built_map) ... ok
+test_03_fifteen_named_nets_and_key_power_paths (test_02_netlist_and_bom.NetlistAndBomTest.test_03_fifteen_named_nets_an
+d_key_power_paths) ... ok
+test_04_bom_quantities_designators_and_supplier_parts (test_02_netlist_and_bom.NetlistAndBomTest.test_04_bom_quantities
+_designators_and_supplier_parts) ... ok
+test_01_gerber_archive_crc_and_layer_set (test_03_manufacturing_and_delivery_qc.ManufacturingAndDeliveryQCTest.test_01_
+gerber_archive_crc_and_layer_set) ... ok
+test_02_step_is_populated_3d_export_not_only_board_outline (test_03_manufacturing_and_delivery_qc.ManufacturingAndDeliv
+eryQCTest.test_02_step_is_populated_3d_export_not_only_board_outline) ... ok
+test_03_bom_xlsx_and_position_are_readable (test_03_manufacturing_and_delivery_qc.ManufacturingAndDeliveryQCTest.test_0
+3_bom_xlsx_and_position_are_readable) ... ok
+test_04_recorded_media_qc_both_versions_identical_video_and_clean_decode (test_03_manufacturing_and_delivery_qc.Manufac
+turingAndDeliveryQCTest.test_04_recorded_media_qc_both_versions_identical_video_and_clean_decode) ... ok
+test_05_srt_25_cues_ordered_nonoverlap_and_hash_matches_manifest (test_03_manufacturing_and_delivery_qc.ManufacturingAn
+dDeliveryQCTest.test_05_srt_25_cues_ordered_nonoverlap_and_hash_matches_manifest) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.038s
+
+OK

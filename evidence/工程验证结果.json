@@ -1,0 +1,291 @@
+{
+  "verified_at_local": "2026-12-26T22:15:00+08:00",
+  "project_id": "c2ba068b02883c9fd7e3b844c603137c70e728af93abf719bc8d313259eb0b2e",
+  "project_name": "GL823K MicroSD读卡器重画｜嘉立创EDA AI生态热身赛",
+  "project_type": "eprj3 folder, newly created for this task",
+  "original_source_sha256": "0a10702e3a85c3370a4874133f89f809330e721efd6b33b73f222095621eec81",
+  "original_source_unchanged": true,
+  "schematic": {
+    "blocks": [
+      {
+        "name": "GL823K_MicroSD_Core",
+        "pages": [
+          {
+            "name": "P1_3V3"
+          }
+        ]
+      }
+    ],
+    "device_count": 12,
+    "symbol_pin_positions": 50,
+    "nets": 15,
+    "pin_nets": {
+      "U1": {
+        "1": "GND",
+        "2": "D1",
+        "3": "D0",
+        "4": "CLK",
+        "5": "CMD",
+        "6": "D3",
+        "7": "D2",
+        "8": "PMOS",
+        "9": "V3.3",
+        "10": "5V",
+        "11": "GND",
+        "12": "LED",
+        "13": "V3.3",
+        "14": "GND",
+        "15": "DP",
+        "16": "DM"
+      },
+      "J1": {
+        "1": "D2",
+        "2": "D3",
+        "3": "CMD",
+        "4": "PMOS",
+        "5": "CLK",
+        "6": "GND",
+        "7": "D0",
+        "8": "D1",
+        "9": "",
+        "10": "GND"
+      },
+      "J2": {
+        "1": "5V",
+        "2": "DM",
+        "3": "DP",
+        "4": "GND",
+        "5": "GND",
+        "6": "GND"
+      },
+      "C1": {
+        "1": "5V",
+        "2": "GND"
+      },
+      "C2": {
+        "1": "5V",
+        "2": "GND"
+      },
+      "C3": {
+        "1": "V3.3",
+        "2": "GND"
+      },
+      "C4": {
+        "1": "V3.3",
+        "2": "GND"
+      },
+      "C5": {
+        "1": "PMOS",
+        "2": "GND"
+      },
+      "R1": {
+        "1": "LED_A",
+        "2": "LED"
+      },
+      "R2": {
+        "1": "5V",
+        "2": "PWR_LED"
+      },
+      "LED1": {
+        "1": "PWR_LED",
+        "2": "GND"
+      },
+      "LED2": {
+        "1": "V3.3",
+        "2": "LED_A"
+      }
+    },
+    "net_members": {
+      "5V": [
+        "C1.1",
+        "C2.1",
+        "J2.1",
+        "R2.1",
+        "U1.10"
+      ],
+      "CLK": [
+        "J1.5",
+        "U1.4"
+      ],
+      "CMD": [
+        "J1.3",
+        "U1.5"
+      ],
+      "D0": [
+        "J1.7",
+        "U1.3"
+      ],
+      "D1": [
+        "J1.8",
+        "U1.2"
+      ],
+      "D2": [
+        "J1.1",
+        "U1.7"
+      ],
+      "D3": [
+        "J1.2",
+        "U1.6"
+      ],
+      "DM": [
+        "J2.2",
+        "U1.16"
+      ],
+      "DP": [
+        "J2.3",
+        "U1.15"
+      ],
+      "GND": [
+        "C1.2",
+        "C2.2",
+        "C3.2",
+        "C4.2",
+        "C5.2",
+        "J1.6",
+        "J1.10",
+        "J2.4",
+        "J2.5",
+        "J2.6",
+        "LED1.2",
+        "U1.1",
+        "U1.11",
+        "U1.14"
+      ],
+      "LED": [
+        "R1.2",
+        "U1.12"
+      ],
+      "LED_A": [
+        "LED2.2",
+        "R1.1"
+      ],
+      "PMOS": [
+        "C5.1",
+        "J1.4",
+        "U1.8"
+      ],
+      "PWR_LED": [
+        "LED1.1",
+        "R2.2"
+      ],
+      "V3.3": [
+        "C3.1",
+        "C4.1",
+        "LED2.1",
+        "U1.9",
+        "U1.13"
+      ]
+    },
+    "initial_drc": {
+      "engine": "sch_Drc.check(true,false,true)",
+      "count": 32,
+      "all": "warn",
+      "rule": "NETOBJECTONGRID"
+    },
+    "final_drc": {
+      "engine": "sch_Drc.check(true,true,true); screen shows fatal0 error0 warn0 info0",
+      "count": 0
+    }
+  },
+  "pcb": {
+    "engine": "嘉立创EDA专业版 4.1.128",
+    "device_count": 12,
+    "pad_count": 53,
+    "ratlines_after_import_and_before_routing": 37,
+    "track_segments": 143,
+    "track_segments_top": 128,
+    "track_segments_bottom": 15,
+    "copper_track_total_length_mil": 13514.187,
+    "copper_track_total_length_mm": 343.26,
+    "vias": 9,
+    "pour": [
+      {
+        "id": "a6bfd99fd07f01e0",
+        "net": "GND",
+        "layer": 1,
+        "name": "GND_TOP_PLANE",
+        "fill": "solid",
+        "priority": 0,
+        "lineWidth": 0.2
+      }
+    ],
+    "outline_layer": 11,
+    "outline_extents_mil": {
+      "xmin": 600,
+      "xmax": 2174.8031,
+      "ymin": -1490,
+      "ymax": -72.6772
+    },
+    "outline_width_mm": 40.0,
+    "outline_height_mm": 36.0,
+    "ratlines_final": 0,
+    "drc_after_route": {
+      "state": "passed",
+      "totalCount": 0,
+      "checkedAt_ms": 1798294340065
+    },
+    "drc_after_pour_final": {
+      "state": "passed",
+      "totalCount": 0,
+      "checkedAt_ms": 1798294476426,
+      "groups": [
+        {
+          "name": "Clearance Error",
+          "count": 0
+        },
+        {
+          "name": "Clearance Error in the same footprint",
+          "count": 0
+        },
+        {
+          "name": "Physical Error",
+          "count": 0
+        },
+        {
+          "name": "Differential Pair Error",
+          "count": 0
+        },
+        {
+          "name": "Connection Error",
+          "count": 0
+        },
+        {
+          "name": "Netlist Error",
+          "count": 0
+        },
+        {
+          "name": "Panel Interference",
+          "count": 0
+        },
+        {
+          "name": "Creepage Error",
+          "count": 0
+        }
+      ],
+      "checked_at_local": "2026-12-26T22:14:36.426+08:00",
+      "ui_observed_all_zero": true
+    }
+  },
+  "connectivity_check": {
+    "schematic_pins_vs_pcb_pin_nets": "same across all pin positions",
+    "pin_positions_compared": 50,
+    "mismatches": [],
+    "pin_net_summary": {
+      "5V": 5,
+      "CLK": 2,
+      "CMD": 2,
+      "D0": 2,
+      "D1": 2,
+      "D2": 2,
+      "D3": 2,
+      "DM": 2,
+      "DP": 2,
+      "GND": 14,
+      "LED": 2,
+      "LED_A": 2,
+      "PMOS": 3,
+      "PWR_LED": 2,
+      "V3.3": 5
+    }
+  }
+}

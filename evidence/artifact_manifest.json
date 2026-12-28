@@ -1,0 +1,81 @@
+{
+  "schema": "gl823k-redraw-artifact-manifest-v1",
+  "note": "SHA-256 of immutable primary design/export/QA evidence at initial public release preparation. Docs and tests are separate.",
+  "files": [
+    {
+      "path": "hardware/GL823K_MicroSD_Redraw/eprj3-intro.md",
+      "bytes": 5831,
+      "sha256": "562c143f175d6d8f86f9566f28444a5154caa9d4c01ee4d57eea092910486c5f"
+    },
+    {
+      "path": "hardware/GL823K_MicroSD_Redraw/GL823K MicroSD读卡器重画｜嘉立创EDA AI生态热身赛.eprj3",
+      "bytes": 2730,
+      "sha256": "6dcce96eee8d069298330ffdd91d656ea25e998765471f8d278c6e1ff2d21c66"
+    },
+    {
+      "path": "hardware/GL823K_MicroSD_Redraw/panel/Panel1.epan2",
+      "bytes": 269,
+      "sha256": "8dfd57131ce6a89028cfd16472c00f3c8f92ba2f11933e1bd71b81b588275366"
+    },
+    {
+      "path": "hardware/GL823K_MicroSD_Redraw/pcb/GL823K_MicroSD_PCB.epcb2",
+      "bytes": 379405,
+      "sha256": "167eed73fb1790e4f3eb82c297264f8e385323c2e14f3a0f18962a40d1bc0764"
+    },
+    {
+      "path": "hardware/GL823K_MicroSD_Redraw/sch/GL823K_MicroSD_Core/GL823K_MicroSD_Core.ecfg",
+      "bytes": 317,
+      "sha256": "14a8fc79d163e75b442768b7fcf07f62204f5611b97aaff3b32904720465690e"
+    },
+    {
+      "path": "hardware/GL823K_MicroSD_Redraw/sch/GL823K_MicroSD_Core/P1_3V3.esch2",
+      "bytes": 461754,
+      "sha256": "0948020eb70967c112bdf9ad7c4d30b589c11a1cf025690780088692aa652675"
+    },
+    {
+      "path": "manufacturing/GL823K_MicroSD_Redraw_3D.step",
+      "bytes": 11418749,
+      "sha256": "f880957a6b74ae7aad729ebc04b94183585aa4375b657e246ace73af71b9ca1e"
+    },
+    {
+      "path": "manufacturing/GL823K_MicroSD_Redraw_BOM.csv",
+      "bytes": 1380,
+      "sha256": "ccfc7ed12fab8b401928d8f71098c4734e7e1bbbc6fd663ee3b331ddb6a24ee6"
+    },
+    {
+      "path": "manufacturing/GL823K_MicroSD_Redraw_BOM.xlsx",
+      "bytes": 7435,
+      "sha256": "841d5454431682323ecb21e8eff418c63fc52a14a18af4b2895b55ddb3732d13"
+    },
+    {
+      "path": "manufacturing/GL823K_MicroSD_Redraw_Gerber.zip",
+      "bytes": 53619,
+      "sha256": "88e6f425345101487051587e3277eb18a3128f9a80f515b7e900347454c59549"
+    },
+    {
+      "path": "manufacturing/GL823K_MicroSD_Redraw_Netlist.txt",
+      "bytes": 29481,
+      "sha256": "fd049d14594e96cf2cd07a99e7fac9dd191ebbec4221055a1d40e41bc4206947"
+    },
+    {
+      "path": "manufacturing/GL823K_MicroSD_Redraw_Pos.csv",
+      "bytes": 5492,
+      "sha256": "28800e29b45ba4dc2f3c376156f0be3ef0c49afda102bcee3f9b87d993b8239f"
+    },
+    {
+      "path": "video/GL823K_Redraw_110s_字幕.srt",
+      "bytes": 2227,
+      "sha256": "b3e572eeaa7f2c9a6793a5bd41b342b07aba32ddd188d43d2d9012c6fec83fdc"
+    },
+    {
+      "path": "evidence/工程验证结果.json",
+      "bytes": 5977,
+      "sha256": "26738e77a075879507cb72bb7a0ab96cbc1e051495296c6c75ab2de7baab2c55"
+    },
+    {
+      "path": "evidence/最终成片QA.json",
+      "bytes": 5148,
+      "sha256": "8ce7b84c6234b53b129bda0de8e3337386c1afaa77efe1bfa8f8472a19278bc7"
+    }
+  ]
+}
