@@ -1,0 +1,32 @@
+{
+  "checked_at_local": "2026-12-28T21:49:27+08:00",
+  "short_url": "https://v.douyin.com/7rHjJvAn0hQ/",
+  "canonical_url": "https://www.douyin.com/video/7723631289894456586",
+  "platform": "Douyin public share page",
+  "http_status": 200,
+  "aweme_id": "7723631289894456586",
+  "author_display_name": "莫奈的午后花园",
+  "title_and_desc": "把嘉立创EDA交给AI：从空白工程绘制读卡器 #嘉立创EDAAI生态热身赛 #嘉立创eda #嘉立创eda设计 #deepseek #deepseekharness",
+  "public_duration_ms": 110016,
+  "public_width": 1080,
+  "public_height": 1920,
+  "public_cover_format": "WEBP",
+  "public_cover_size": [
+    540,
+    721
+  ],
+  "public_cover_sha256": "6eb83749301c5e97acfe27765c97678e1dff57c704b8217a61d70793a96d8e13",
+  "matched_to_delivery": "Public cover visually matches our delivered hook cover generated from final master at 0.300s; title/author-posted context/duration/resolution correspond to the uploaded GL823K redraw film (not the earlier reference by another author).",
+  "delivered_main_sha256": "283d662201e140ad947d72ede3c353bf7065811c114363a783ba8c68554a8e98",
+  "delivered_duration_s": 110.0,
+  "delivered_resolution": [
+    1080,
+    1920
+  ],
+  "public_has_project_topic_tag": true,
+  "public_has_deepseek_tags": true,
+  "public_has_rocket_power_or_kevin_macleod_credit": false,
+  "attribution_action_required": true,
+  "attribution_note": "CC BY 4.0 credit for Rocket Power by Kevin MacLeod was not found in public metadata at check time; add to Douyin caption or pinned comment.",
+  "no_voice_version_publicly_posted": false
+}

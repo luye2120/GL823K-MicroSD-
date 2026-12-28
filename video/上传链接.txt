@@ -1,21 +1,21 @@
-【上传前必须替换本文件】
+公开仓库（2026-12-28已发布）：
+https://github.com/luye2120/GL823K-MicroSD-
 
-配音配乐版（主成片）公开链接：
-待上传：建议发布到可公开访问、评审期间可持续访问的平台（如B站/抖音/视频号/YouTube等，平台不限）
+配音配乐版（主成片，已公开发布；公开元数据核验2026-12-28）：
+https://v.douyin.com/7rHjJvAn0hQ/
+公开页解析作品：https://www.douyin.com/video/7723631289894456586
+公开标题：把嘉立创EDA交给AI：从空白工程绘制读卡器
+作者显示名：莫奈的午后花园
+公开封面与交付成片0.3s封面帧一致；公开转码时长110.016s，画面1080×1920；与交付110.000s母片对应。
 
-无旁白配乐版公开链接（可选）：
-待上传
+无旁白配乐版（同视频流）：
+未单独发布；本地有110s备用。可放公开视频说明/置顶评论，或在其它公开平台补传后更新本文件。
 
-发布文案必须完整保留： #嘉立创EDA AI生态热身赛
-发布文案/置顶必须保留音乐署名：
-“Rocket Power” Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License.
-https://creativecommons.org/licenses/by/4.0/
-
-本地成片文件名（不是公开链接，提交表不能只填本地路径）：
+本地成片文件名（不是公开链接，提交表应填上面的抖音URL，不填本地路径）：
 GL823K_Redraw_110s_配音配乐版.mp4
 GL823K_Redraw_110s_无旁白配乐版.mp4
 
-提交表的 GitHub公开仓库地址（已发布）：
-https://github.com/luye2120/GL823K-MicroSD-
-
-GitHub公开发布、视频链接仍待上传/替换：2026-12-28。
+发布页当前已见话题：#嘉立创EDAAI生态热身赛 #嘉立创eda #嘉立创eda设计 #deepseek #deepseekharness
+【2026-12-28核对发现】公开页当前可见文案尚未出现配乐署名。请立即在抖音作品文案/置顶评论补：
+“Rocket Power” Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License. https://creativecommons.org/licenses/by/4.0/
+本文件/README里的署名不能代替发布页署名。
