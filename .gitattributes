@@ -1,0 +1,13 @@
+# Preserve byte hashes recorded in evidence/artifact_manifest.json across checkouts.
+* text=auto eol=lf
+hardware/** -text
+manufacturing/** -text
+evidence/artifact_manifest.json -text
+evidence/工程验证结果.json -text
+evidence/最终成片QA.json -text
+video/GL823K_Redraw_110s_字幕.srt -text
+*.png binary
+*.jpg binary
+*.webp binary
+*.zip binary
+*.xlsx binary

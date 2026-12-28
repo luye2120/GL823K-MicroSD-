@@ -1,0 +1,96 @@
+{
+  "name": "GL823K MicroSD读卡器重画｜嘉立创EDA AI生态热身赛",
+  "owner_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "creator_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "created_at": "2026-12-26 22:00:05",
+  "updated_at": "2026-12-26 22:00:05",
+  "modifier_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "content": "嘉立创EDA AI生态热身赛演示：从空白工程开始，参考既有原理图，用嘉立创EDA专业版CLI/Source API重新绘制MicroSD读卡器并逐项复查。原始工程只读。",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "07ab4f147fc3497d",
+  "branch_uuid": "",
+  "pcb_count": 0,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "2e33eb4877c224a2": {
+        "uuid": "2e33eb4877c224a2",
+        "title": "GL823K_MicroSD_Reader",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "9f887d66fe0bce7a": {
+        "uuid": "9f887d66fe0bce7a",
+        "name": "GL823K_MicroSD_Core",
+        "board": "2e33eb4877c224a2",
+        "source": "",
+        "version": "1798294159608",
+        "updateTime": 1798294159608
+      }
+    },
+    "sheets": {
+      "2546b7958fa0bc7c": {
+        "uuid": "2546b7958fa0bc7c",
+        "title": "P1_3V3",
+        "schematic_uuid": "9f887d66fe0bce7a",
+        "zIndex": 1,
+        "source": "",
+        "version": "1798294159608",
+        "updateTime": 1798294159608
+      }
+    },
+    "pcbs": {
+      "65af8fa768d1be59": {
+        "uuid": "65af8fa768d1be59",
+        "title": "GL823K_MicroSD_PCB",
+        "board": "2e33eb4877c224a2",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1798294357573",
+        "updateTime": 1798294357573
+      }
+    },
+    "panels": {
+      "0dbf810bc0300f37": {
+        "uuid": "0dbf810bc0300f37",
+        "title": "Panel1",
+        "zIndex": null
+      }
+    },
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "0819f05c4eef4c71ace90d822a990e87"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "07ab4f147fc3497d",
+    "settings": {
+      "UNIVERSAL": {
+        "dataType": "UNIVERSAL",
+        "data": {
+          "allowLibRename": true,
+          "defaultNetName": true,
+          "wireMultipleNet": true,
+          "netFlagCrossLayerConnection": true,
+          "netLabelCrossPageConnection": true,
+          "busGenerateNetClass": true,
+          "relevanceDisplayRow": "SINGLE",
+          "relevanceBelongSchPage": "NAME",
+          "relevanceLocation": "ZONE",
+          "multipartCrossLayer": true,
+          "nonElectronicAddIntoBom": false,
+          "nonElectronicUpdatePcb": false
+        }
+      }
+    }
+  }
+}

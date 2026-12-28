@@ -1,0 +1,22 @@
+# local/editor caches
+.hyperframes/
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db
+.env*
+
+# large render products / raw private workbook (use public video URL or GitHub Releases)
+*.mp4
+*.wav
+*.mp3
+*.mov
+*.webm
+
+# never commit credentials or local machine logs
+*.pem
+*.key
+*.log
+local_private/
