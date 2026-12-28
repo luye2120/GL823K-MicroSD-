@@ -1,0 +1,21 @@
+【上传前必须替换本文件】
+
+配音配乐版（主成片）公开链接：
+待上传：建议发布到可公开访问、评审期间可持续访问的平台（如B站/抖音/视频号/YouTube等，平台不限）
+
+无旁白配乐版公开链接（可选）：
+待上传
+
+发布文案必须完整保留： #嘉立创EDA AI生态热身赛
+发布文案/置顶必须保留音乐署名：
+“Rocket Power” Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License.
+https://creativecommons.org/licenses/by/4.0/
+
+本地成片文件名（不是公开链接，提交表不能只填本地路径）：
+GL823K_Redraw_110s_配音配乐版.mp4
+GL823K_Redraw_110s_无旁白配乐版.mp4
+
+提交表的 GitHub公开仓库地址（已发布）：
+https://github.com/luye2120/GL823K-MicroSD-
+
+GitHub公开发布、视频链接仍待上传/替换：2026-12-28。
