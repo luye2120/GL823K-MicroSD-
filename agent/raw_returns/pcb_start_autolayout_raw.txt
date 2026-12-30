@@ -1,0 +1,2 @@
+﻿
+{"ok":true,"value":{"t0":"2026-12-26T14:09:38.448Z","tab":"65af8fa768d1be59@c2ba068b02883c9fd7e3b844c603137c70e728af93abf719bc8d313259eb0b2e","ready":true,"job":{"jobId":"autoroute-1"},"t1":"2026-12-26T14:09:39.146Z"},"logs":[],"durationMs":700}

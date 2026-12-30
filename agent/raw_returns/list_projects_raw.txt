@@ -1,0 +1,2 @@
+
+{"ok":true,"value":{"out":[],"cur":null,"paths":["<EDA_PROJECTS_DIR>"]},"logs":[],"durationMs":7}

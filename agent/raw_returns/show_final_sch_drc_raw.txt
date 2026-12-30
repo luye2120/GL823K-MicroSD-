@@ -1,0 +1,2 @@
+﻿
+{"ok":true,"value":{"t0":"2026-12-26T14:14:25.067Z","tab":"2546b7958fa0bc7c@c2ba068b02883c9fd7e3b844c603137c70e728af93abf719bc8d313259eb0b2e","ready":true,"consistent":{"ok":true,"timeout":false,"startTime":1798294465885,"endTime":1798294465908},"drc":[],"drcN":0,"t1":"2026-12-26T14:14:26.816Z"},"logs":[],"durationMs":1750}

@@ -4,7 +4,11 @@
 **建议赛道：AI Agent 赛道（Agent Workflow / 实际案例演示）**  
 **AI模型厂商：DeepSeek（深度求索）**；本次由 DeepSeek Harness 中的 DeepSeek 模型通过嘉立创EDA专业版 CLI / Source API 执行。未使用/冒充 OpenAI、ChatGPT 或 Codex。
 
-> **仓库状态（2026-12-28 UTC+8）**：公开仓库已发布在 <https://github.com/luye2120/GL823K-MicroSD->。真实本地制作/截图为2026-12-26 22:00–22:15；GitHub公开开发记录从2026-12-28初始化本仓库开始，共5次真实提交（保留初始LICENSE、加入工程/导出、加入证据/测试、加入文档/README、登记已发布视频链接与核验状态）。**没有把历史提交倒签到12-26，也没有伪造连续远程Commit历史。** 主片已公开在抖音，见下方视频表与`video/上传链接.txt`；无旁白备用版未单独发布。公开页当前可见文案未检出配乐署名，须尽快补CC BY4.0署名（见下）。详见[docs/提交前核对.md](docs/提交前核对.md)。
+> **仓库状态（2026-12-30 审核整改后更新）**：公开仓库 <https://github.com/luye2120/GL823K-MicroSD->。最初审核反馈“README说明核心AI脚本未公开，且未保留公开仓库连续开发记录”。我们已**开放全部43个实际执行过的Agent动作JS脚本和43份对应原始CLI返回**到[`agent/`](agent/README.md)（含来源/脱敏/SHA-256清单）；它们是2026-12-26重画时实际运行的调用代码，不是事后补写的替代品。同时删除此前“脚本仅内部审计、不公开”的说明。详细整改与限界见[`审核整改说明.md`](审核整改说明.md)。 
+>
+> **历史不能伪造**：真实本地制作/截图为2026-12-26 22:00–22:15；GitHub仓库由用户于2026-12-28创建，此前没有公开commit/PR。2026-12-28的真实提交是GitHub初始提交+4个增量提交，2026-12-30审核整改又公开源码/更新说明（真实提交数见GitHub提交页）。**没有把历史提交倒签到12-26，没有空提交或伪造连续远程历史；因此“从启动起公开可追溯”的历史缺口仍如实存在，需主办方认定。** 
+>
+> 主片已公开在抖音，见下方视频表与`video/上传链接.txt`；无旁白备用版未单独发布。公开页当前可见文案未检出配乐署名，须尽快补CC BY4.0署名（见下）。历史/提交状态详见[docs/提交前核对.md](docs/提交前核对.md)。
 
 ![项目封面：我把嘉立创EDA交给AI，从0重画GL823K MicroSD读卡器](docs/images/cover.png)
 
@@ -52,6 +56,7 @@
 ## 仓库里有什么
 
 ```text
+├─ agent/                            # 审核整改开放：43个实际JS动作源码+43份原始返回+来源清单（见agent/README.md）
 ├─ hardware/GL823K_MicroSD_Redraw/   # 可直接用嘉立创EDA专业版打开的独立.eprj3文件夹
 │  ├─ *.eprj3 (manifest)             #   板名 GL823K_MicroSD_Reader / Schematic GL823K_MicroSD_Core / P1_3V3 / PCB
 │  ├─ sch/.../P1_3V3.esch2           #   实际保存的单页原理图
@@ -59,14 +64,14 @@
 ├─ manufacturing/                     # 软件真实导出的STEP、Gerber zip、BOM xlsx/csv、坐标csv、JLCEDA网表
 ├─ evidence/                          # 工程验证结果.json、最终成片QA.json、真实成片关键帧、SHA-256清单
 ├─ video/GL823K_Redraw_110s_字幕.srt  # 25条与原片烧录同源的字幕
-├─ tests/                             # 3个离线可运行测试模块（12个用例，仅Python标准库）
-├─ test_results/unittest_run.txt      # 本次真实运行：Ran 12 tests … OK
+├─ tests/                             # 4个离线可运行测试模块（17个用例，仅Python标准库）
+├─ test_results/unittest_run.txt      # 本次真实运行：Ran 17 tests … OK
 ├─ docs/                              # 提交前核对、素材许可、AI模型/流程、立项目标完成情况简述
 ├─ 目标验收表.md                      # 已验证/未验证目标、证据、建议权重与状态
 └─ 立项目标完成情况简述.md            # 可直接用于提交表的草稿
 ```
 
-**不放进公开仓库**：原用户私有旧工程、参考抖音作者的原视频/音轨、其它项目截图、本机用户名/绝对路径日志、未获再分发许可的数据手册/字体/大体积wav/MP4。成片视频建议作为公开平台链接或GitHub Release附件，不塞进普通git历史。`evidence/artifact_manifest.json`冻结了工程/制造导出/QA/SRT共15项的字节数与SHA-256；`.gitattributes`用`-text`保护这些文件换行不改哈希。
+**仍不放进公开仓库**：原用户私有旧工程、参考抖音作者的原视频/音轨、其它项目截图、与本次运行无关的私人信息、未获再分发许可的数据手册/字体/大体积wav/MP4。成片视频作为公开平台链接。`evidence/artifact_manifest.json`冻结了工程/制造导出/QA/SRT共15项的字节数与SHA-256；`.gitattributes`用`-text`保护这些文件换行不改哈希。**本次重画实际运行的API脚本及返回已经公开**：`agent/scripts/`与`agent/raw_returns/`，脱敏只涉及本机绝对目录、一个团队UUID字段，核心调用、参数、错误和返回数据均保留，见`agent/provenance.json`。
 
 ## 三个可运行测试案例
 
@@ -76,7 +81,7 @@
 python -m unittest discover -s tests -p "test_*.py" -v
 ```
 
-实测输出已存[`test_results/unittest_run.txt`](test_results/unittest_run.txt)：**Ran 12 tests in 0.038s — OK**。
+实测输出已存[`test_results/unittest_run.txt`](test_results/unittest_run.txt)：**Ran 17 tests in 0.783s — OK**。
 
 1. `tests/test_01_project_and_artifacts.py`（3用例）：artifact SHA-256全部一致；新`.eprj3` manifest是单Boards/Schematic/Page/PCB命名、`created_at=2026-12-26 22:00:05`、folder格式、从空白重画描述；原理图/PCB编译源真实存在、非空、头记录合法。 
 2. `tests/test_02_netlist_and_bom.py`（4用例）：12设计号/50引脚位；与冻结的as-built金标`expected_netlist.json`逐脚一致（仅J1.9有意NC）；15网成员精确集合（PMOS=`C5.1,J1.4,U1.8`等）；BOM8料12颗与网表制造商料号一致。 
@@ -93,18 +98,18 @@ python -m unittest discover -s tests -p "test_*.py" -v
 5. `openPcb3DPreview`/`getCurrentRenderedAreaImage`得到真实原生WebGPU3D；`pcb_ManufactureData.get3DFile/getGerberFile/getBomFile/getPickAndPlaceFile/getNetlistFile`导出。 
 6. 组装事实实证片：HyperFrames0.9.77 11场+25条字幕；Edge TTS zh-CN-YunxiNeural+42%重写11句并实测词边界；配乐CC BY4.0新节选110s+原创低电平自合成提示音；HyperFrames最终`check --json` ok=true、0error、仅1条同轨字幕密度warning。 
 
-更细的公开版记录见[docs/AI模型与执行说明.md](docs/AI模型与执行说明.md)、[docs/制作过程_公开版.md](docs/制作过程_公开版.md)；完整带时间戳/原始API记录的内部证据存档在提交材料包，不把个人路径发布到公网。
+更细的公开版记录见[docs/AI模型与执行说明.md](docs/AI模型与执行说明.md)、[docs/制作过程_公开版.md](docs/制作过程_公开版.md)。**完整动作源码与逐次原始API返回现已在[agent/README.md](agent/README.md)公开**；其中只把本机绝对目录/一个团队UUID替换为占位符，并用`provenance.json`记录原文件/公开文件哈希。原重画运行43个JS+43个返回都可直接查看。
 
 ## 怎样打开/检查工程
 
 - 用嘉立创EDA专业版（本次V4.1.128）`文件 → 打开工程`指向`hardware/GL823K_MicroSD_Redraw`（文件夹式.eprj3）。如果版本较新，打开后仅做只读查看；不同版本可能升级格式，别覆盖唯一交付副本。 
 - 离线验证不用装EDA：直接运行上面unittest，或`Get-FileHash -Algorithm SHA256`对照`evidence/artifact_manifest.json`。 
-- 本仓库的原始**AI操作脚本与返回**是内部审计材料；公开部分保留结果/测试，避免把本机绝对路径、账号/团队UUID和未授权原始工程发布。需要完整复跑可见[docs/复现与证据范围.md](docs/复现与证据范围.md)。 
+- **实际运行的AI操作脚本与原始返回已公开**：`agent/scripts/`43个JS、`agent/raw_returns/`43个JSON外层包装，含选型、DRC报错修复、布线被拒重试等真实参数/返回。仅脱敏本机绝对路径、一个团队UUID字段；未删除调用逻辑或错误。`tests/test_04_agent_source_provenance.py`校验这86个文件与关键数值。复现范围与限制见[docs/复现与证据范围.md](docs/复现与证据范围.md)。
 
 ## 已实现 / 未实现
 
-- 已实现：独立的真实新工程；可编辑原理图+PCB；软件DRC0与飞线0；可读制造导出；原始窗口过程证据；110s比赛演示片；3模块12用例离线测试通过；统一参赛话题与品牌露出。 
-- 未实现：打样/上电/读卡性能/兼容/可靠性/SI/PI/EMC/结构装配签核；第三方CAM/DFM受理；可通用安装的EDA插件/SDK/Skill产品；公网仓库持续commit历史与社区试用反馈。 
+- 已实现：独立的真实新工程；可编辑原理图+PCB；软件DRC0与飞线0；可读制造导出；原始窗口过程证据；110s比赛演示片；4模块17用例离线测试通过；**所报AI Agent的43个实际动作源码/43份原始返回公开**；统一参赛话题与品牌露出。 
+- 未实现：打样/上电/读卡性能/兼容/可靠性/SI/PI/EMC/结构装配签核；第三方CAM/DFM受理；可通用安装的EDA插件/SDK/Skill产品；从项目启动即公开的连续GitHub历史与社区试用反馈。本项目是模型经DeepSeek Harness发出的实际一次性动作脚本实证，不是开源模型权重/通用Agent框架。 
 - **本次交付的定位是比赛演示候选，不是官方已受理作品，不保证获奖；报名提交请以官方最新页面为准。**
 
 ## 许可与署名

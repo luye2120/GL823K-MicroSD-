@@ -1,0 +1,1 @@
+﻿let out={t0:new Date().toISOString()}; try{let r=await eda.pcb_Drc.checkDetailed({includeGroups:true}); out.drc=r; out.keys=r?Object.keys(r):null;}catch(e){out.err=String(e)} out.t1=new Date().toISOString(); return out;

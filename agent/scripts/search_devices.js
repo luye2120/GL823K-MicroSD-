@@ -1,0 +1,2 @@
+﻿const keys=['GL823K-HCY04','XKTF-N02-G','U217-04XN-XXR84','10uF','100nF','1k','17-21/GHC-XS1T2M/3T','10-22uF','1-10k']; const out={};
+for(const k of keys){try{const r=await eda.lib_Device.search(k,undefined,undefined,undefined,12,1); out[k]=(r||[]).map(x=>({name:x.name,uuid:x.uuid,libraryUuid:x.libraryUuid,supplierId:x.supplierId,manufacturerId:x.manufacturerId,footprintName:x.footprint?.name,symbolUuid:x.symbol?.uuid,symbolLibraryUuid:x.symbol?.libraryUuid,deviceName:x.deviceName,props:x.props||x.properties}));}catch(e){out[k]={error:String(e)}}} return out;

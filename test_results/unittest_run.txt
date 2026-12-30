@@ -1,7 +1,7 @@
 ﻿python.exe : test_01_artifact_sha256_manifest (test_01_project_and_artifacts.ProjectAndArtifactsTest.test_01_artifact_s
 ha256_manifest) ... ok
-所在位置 行:26 字符: 63
-+ ... NG='utf-8'; & D:\python\python.exe -m unittest discover -s tests -p ' ...
+所在位置 行:1 字符: 229
++ ... | Out-Null; & D:\python\python.exe -m unittest discover -s tests -p ' ...
 +                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
     + CategoryInfo          : NotSpecified: (test_01_artifac...anifest) ... ok:String) [], RemoteException
     + FullyQualifiedErrorId : NativeCommandError
@@ -28,8 +28,18 @@ test_04_recorded_media_qc_both_versions_identical_video_and_clean_decode (test_0
 turingAndDeliveryQCTest.test_04_recorded_media_qc_both_versions_identical_video_and_clean_decode) ... ok
 test_05_srt_25_cues_ordered_nonoverlap_and_hash_matches_manifest (test_03_manufacturing_and_delivery_qc.ManufacturingAn
 dDeliveryQCTest.test_05_srt_25_cues_ordered_nonoverlap_and_hash_matches_manifest) ... ok
+test_01_all_43_recorded_scripts_and_43_raw_returns_are_public_and_hash_match (test_04_agent_source_provenance.AgentSour
+ceProvenanceTest.test_01_all_43_recorded_scripts_and_43_raw_returns_are_public_and_hash_match) ... ok
+test_02_redactions_are_minimal_declared_and_no_original_identifier_leaks (test_04_agent_source_provenance.AgentSourcePr
+ovenanceTest.test_02_redactions_are_minimal_declared_and_no_original_identifier_leaks) ... ok
+test_03_real_api_calls_present_not_stubs_and_critical_errors_are_in_raw_return (test_04_agent_source_provenance.AgentSo
+urceProvenanceTest.test_03_real_api_calls_present_not_stubs_and_critical_errors_are_in_raw_return) ... ok
+test_04_route_pour_drc_and_export_counts_match_frozen_evidence (test_04_agent_source_provenance.AgentSourceProvenanceTe
+st.test_04_route_pour_drc_and_export_counts_match_frozen_evidence) ... ok
+test_05_manifest_and_opened_markdown_do_not_claim_git_was_historical (test_04_agent_source_provenance.AgentSourceProven
+anceTest.test_05_manifest_and_opened_markdown_do_not_claim_git_was_historical) ... ok
 
 ----------------------------------------------------------------------
-Ran 12 tests in 0.038s
+Ran 17 tests in 0.783s
 
 OK

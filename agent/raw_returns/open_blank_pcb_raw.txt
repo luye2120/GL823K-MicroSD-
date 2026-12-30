@@ -1,0 +1,2 @@
+﻿
+{"ok":true,"value":{"t0":"2026-12-26T14:06:27.800Z","tab":"65af8fa768d1be59@c2ba068b02883c9fd7e3b844c603137c70e728af93abf719bc8d313259eb0b2e","ready":true,"cur":{"itemType":"PCB","uuid":"65af8fa768d1be59","name":"GL823K_MicroSD_PCB","parentProjectUuid":"c2ba068b02883c9fd7e3b844c603137c70e728af93abf719bc8d313259eb0b2e","parentBoardName":"GL823K_MicroSD_Reader"},"t1":"2026-12-26T14:06:37.809Z"},"logs":[],"durationMs":10010}

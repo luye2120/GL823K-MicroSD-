@@ -1,0 +1,2 @@
+
+{"ok":true,"value":{"t0":"2026-12-26T14:00:05.890Z","t1":"2026-12-26T14:00:07.824Z","projectId":"c2ba068b02883c9fd7e3b844c603137c70e728af93abf719bc8d313259eb0b2e","err":null,"info":{"itemType":"Project","uuid":"c2ba068b02883c9fd7e3b844c603137c70e728af93abf719bc8d313259eb0b2e","friendlyName":"GL823K MicroSD读卡器重画｜嘉立创EDA AI生态热身赛","teamUuid":"<REDACTED_TEAM_UUID>"}},"logs":[],"durationMs":1940}

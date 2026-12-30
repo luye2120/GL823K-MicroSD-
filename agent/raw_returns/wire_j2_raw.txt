@@ -1,0 +1,2 @@
+﻿
+{"ok":true,"value":{"t0":"2026-12-26T14:05:16.413Z","ok":6,"failed":[],"persist":{"ok":true,"value":{"waitedMs":453,"pendingDocs":[]}},"j2":{"1":"vcc→5V","2":"d-→DM","3":"d+→DP","4":"gnd→GND","5":"5→GND","6":"6→GND"},"t1":"2026-12-26T14:05:18.072Z"},"logs":[],"durationMs":1661}

@@ -1,0 +1,1 @@
+﻿let out={t0:new Date().toISOString()}; try{out.job=await eda.pcb_Document.startAutoRouting({cornerStyle:EPCB_AutoRoutingCornerStyle.DEGREE_45,optimization:EPCB_AutoRoutingOptimization.COMPLETION});}catch(e){out.err=String(e)} out.t1=new Date().toISOString(); return out;

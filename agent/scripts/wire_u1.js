@@ -1,0 +1,7 @@
+﻿const pid='c2ba068b02883c9fd7e3b844c603137c70e728af93abf719bc8d313259eb0b2e',sn='GL823K_MicroSD_Core',pn='P1_3V3';
+const wires=[
+ {net:'D1',line:[[310,675],[292,675]]},{net:'D0',line:[[310,665],[292,665]]},{net:'CLK',line:[[310,655],[292,655]]},{net:'CMD',line:[[310,645],[292,645]]},{net:'D3',line:[[310,635],[292,635]]},{net:'D2',line:[[310,625],[292,625]]},{net:'PMOS',line:[[310,615],[292,615]]},
+ {net:'V3.3',line:[[410,615],[428,615]]},{net:'5V',line:[[410,625],[428,625]]},{net:'GND',line:[[410,635],[428,635]]},{net:'LED',line:[[410,645],[428,645]]},{net:'V3.3',line:[[410,655],[428,655]]},{net:'GND',line:[[410,665],[428,665]]},{net:'DP',line:[[410,675],[428,675]]},{net:'DM',line:[[410,685],[428,685]]}
+]; let out={t0:new Date().toISOString(),ok:0,failed:[]};
+for(const w of wires){try{let r=await eda.sch_SourcePrimitiveWire.add({projectId:pid,schematicName:sn,pageName:pn,line:w.line,net:w.net}); if(r?.ok)out.ok++; else out.failed.push({w,r});}catch(e){out.failed.push({w,error:String(e)})}}
+out.persist=await eda.sch_SourceDocument.waitForPersistReady({projectId:pid}); await new Promise(r=>setTimeout(r,1400)); let nl=await eda.sch_Netlist.getNetlist('JLCEDA'); let j=JSON.parse(nl); let c=Object.values(j.components||{}).find(x=>x.props.Designator==='U1'); out.u1=Object.fromEntries(Object.entries(c?.pinInfoMap||{}).map(([k,v])=>[k,v.name+'→'+v.net])); out.t1=new Date().toISOString(); return out;
